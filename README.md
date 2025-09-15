@@ -1,4 +1,4 @@
-# beacon_track_app
+# beacon_finder
 
 A new Flutter project.
 
