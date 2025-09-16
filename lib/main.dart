@@ -157,7 +157,7 @@ class _HomePageState extends State<HomePage> {
                     leading: const Icon(Icons.bluetooth),
                     title: Text("${beacon['name']}"),
                     subtitle: Text(
-                      "Beacon ID: ${beacon['beaconId']} RSSI: ${beacon['rssi']} dBm",
+                      "Beacon ID: ${beacon['beaconId']} Distance(RSSI): ${beacon['rssi']} dBm",
                     ),
                     trailing: IconButton(
                       icon: const Icon(Icons.copy),
